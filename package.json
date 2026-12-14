@@ -43,5 +43,9 @@
     "ts-node": "~8.3.0",
     "tslint": "~6.1.0",
     "typescript": "~3.8.3"
+  },
+  "overrides": {
+    "tar": "^8.1.8",
+    "fsevents@^1": "1.2.13"
   }
 }
